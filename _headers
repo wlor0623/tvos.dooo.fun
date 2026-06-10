@@ -1,0 +1,7 @@
+/tvos26.mobileconfig
+  Content-Type: application/x-apple-aspen-config
+  Content-Disposition: attachment; filename="tvos26.mobileconfig"
+
+/*.mobileconfig
+  Content-Type: application/x-apple-aspen-config
+  Content-Disposition: attachment

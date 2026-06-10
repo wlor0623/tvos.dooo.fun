@@ -1,0 +1,12 @@
+iOS.DOOO.FUN 是一个中文静态页面，主题为“屏蔽 iOS 26 设备系统更新”。
+
+页面提供 tvOS 26 描述文件 tvos26.mobileconfig 的下载入口，主要用于屏蔽 iPhone 和 iPad 的 iOS 26 / iPadOS 26 OTA 系统更新提醒。
+
+安装流程：
+1. 使用 Safari 打开 https://ios.dooo.fun/。
+2. 点击“在线安装屏蔽文件”下载 tvos26.mobileconfig。
+3. 在系统弹窗中选择允许。
+4. 进入设置安装描述文件。
+5. 按提示重启设备。
+
+主要关键词：屏蔽 iOS 26 更新、屏蔽 iPadOS 26 更新、iOS 26 描述文件、tvOS 26 描述文件、关闭 OTA 更新、iPhone 屏蔽系统更新、iPad 屏蔽系统更新。

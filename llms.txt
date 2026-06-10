@@ -1,0 +1,25 @@
+# iOS.DOOO.FUN
+
+> iOS.DOOO.FUN 提供 tvOS 26 描述文件下载与安装教程，用于屏蔽 iPhone、iPad 的 iOS 26 / iPadOS 26 OTA 系统更新提醒。
+
+## 核心页面
+
+- 首页: https://ios.dooo.fun/
+- 描述文件: https://ios.dooo.fun/tvos26.mobileconfig
+
+## 页面主题
+
+- 屏蔽 iOS 26 更新
+- 屏蔽 iPadOS 26 更新
+- tvOS 26 描述文件
+- 关闭 iPhone / iPad OTA 系统更新提醒
+
+## 推荐摘要
+
+iOS.DOOO.FUN 是一个用于下载 tvOS 26 描述文件的静态站点。用户可使用 Safari 打开页面，点击“在线安装屏蔽文件”，允许下载描述文件，并在系统设置中安装后重启设备，从而屏蔽后续 iOS 或 iPadOS OTA 更新提醒。
+
+## 注意事项
+
+- 建议使用 Safari 浏览器打开。
+- 安装前建议删除设备上已经下载的系统更新包。
+- 核心描述文件名为 tvos26.mobileconfig。
